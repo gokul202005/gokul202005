@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:818CF8,100:FF9900&height=180&section=header&text=JN%20Gokul%20Krishna&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer&descAlignY=58&descSize=18" alt="Colourful header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:818CF8,100:FF9900&height=180&section=header&text=JN%20Gokul%20Krishna&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Data%20Science%20Engineer&descAlignY=58&descSize=18" alt="Colourful header banner" />
 
 </div>
 
@@ -51,7 +51,11 @@ Right now I'm adding the cloud layer to that stack through a **45-day AWS course
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,aws,linux,git,github,mysql,mongodb,tensorflow&theme=dark" alt="Colourful tech icons" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,react,aws,linux,git,github,mysql,mongodb,tensorflow&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,fastapi,react,aws,linux,git,github,mysql,mongodb,tensorflow&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,aws,linux,git,github,mysql,mongodb,tensorflow&theme=light" alt="Colourful tech icons" />
+</picture>
 
 </div>
 
@@ -95,12 +99,28 @@ Right now I'm adding the cloud layer to that stack through a **45-day AWS course
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gokul202005&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul202005&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=gokul202005&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=gokul202005&show_icons=true&theme=default&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gokul202005&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul202005&layout=compact&theme=radical&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul202005&layout=compact&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul202005&layout=compact&theme=default&hide_border=true" alt="Top languages" />
+</picture>
 
-<img src="https://streak-stats.demolab.com/?user=gokul202005&theme=radical&hide_border=true" alt="GitHub streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=gokul202005&theme=radical&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=gokul202005&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=gokul202005&theme=default&hide_border=true" alt="GitHub streak" />
+</picture>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gokul202005&theme=react-dark&hide_border=true&area=true" alt="Contribution activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gokul202005&theme=react-dark&hide_border=true&area=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gokul202005&theme=github-light&hide_border=true&area=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gokul202005&theme=github-light&hide_border=true&area=true" alt="Contribution activity graph" />
+</picture>
 
 </div>
 

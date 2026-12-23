@@ -4,11 +4,12 @@
 
 ### Final-Year AI & Data Science Engineer · Building Agentic AI Products · Learning AWS Cloud
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=720&lines=Agentic+AI+%7C+Text-to-SQL+%7C+Forecasting;Python+%2B+FastAPI+%2B+React+%2B+LLMs;45-Day+AWS+Cloud+Journey+in+Progress;Turning+Models+into+Usable+Products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=720&lines=Agentic+AI+%7C+Text-to-SQL+%7C+Forecasting;Python+%2B+FastAPI+%2B+React+%2B+LLMs;Turning+Models+into+Usable+Products" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gokul-krishna-20aug05)
 [![Credly](https://img.shields.io/badge/Credly-Badges-FF6B35?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/jn-gokul-krishna)
 [![GitHub](https://img.shields.io/badge/GitHub-gokul202005-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gokul202005)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-phi-fawn-90.vercel.app/)
 ![Profile Views](https://komarev.com/ghpvc/?username=gokul202005&style=for-the-badge&color=FF9900)
 
 </div>
@@ -37,19 +38,6 @@ Right now I'm adding the cloud layer to that stack through a **45-day AWS course
 | **🤖 Agentic AI Decision Support Platform** | Ask business questions in plain English over **100,000 retail transactions** — the agent writes SQL, self-corrects on errors with retries, forecasts revenue, and explains the answer | React.js · FastAPI · Llama 3.2 · Ollama · MCP · Prophet |
 | **🍲 AI-Based Surplus Food Redistribution System** | Matches surplus food to the right recipients intelligently, with role-based workflows and dashboards for donors, NGOs, and admins | React.js · FastAPI · Machine Learning · REST APIs |
 | **🌾 Crop & Fertilizer Recommendation System** | Recommends crops and fertilizer from soil and weather inputs — built during my Edunet Foundation internship | Python · Machine Learning · Scikit-learn |
-
----
-
-## ☁️ My AWS Journey
-
-> Learning cloud the production way: build it, break it, document it, terminate it.
-
-- ✅ Created and secured my AWS account — Free Plan, budget alerts, IAM user
-- ✅ Launched **Amazon Linux 2023 EC2** (`t3.micro`, Mumbai) — key pair, security group, Instance Connect, Linux commands
-- ✅ Documented the full EC2 flow as a visual infographic guide with my own screenshots
-- ✅ GitHub profile README + GitHub Pages deployment practice
-- 🔄 In progress: Ubuntu EC2, NGINX on GitHub Pages, VPC visuals
-- 🔜 Next: S3 static hosting · CloudWatch · SNS · VPC deep-dive · Docker · ECS/ECR · Jenkins
 
 ---
 
@@ -117,6 +105,7 @@ AICTE–Shell virtual internship. Built a crop and fertilizer recommendation sys
 - 💼 LinkedIn: https://www.linkedin.com/in/gokul-krishna-20aug05
 - 🏅 Credly: https://www.credly.com/users/jn-gokul-krishna
 - 🐙 GitHub: https://github.com/gokul202005
+- 🌐 Portfolio: https://portfolio-phi-fawn-90.vercel.app/
 
 <div align="center">
 

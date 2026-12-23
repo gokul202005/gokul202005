@@ -17,6 +17,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-gokul202005-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gokul202005)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-phi-fawn-90.vercel.app/)
 ![Profile Views](https://komarev.com/ghpvc/?username=gokul202005&style=for-the-badge&color=FF9900)
+[![Followers](https://img.shields.io/github/followers/gokul202005?label=Followers&style=for-the-badge&color=38BDF8&labelColor=0D1117)](https://github.com/gokul202005?tab=followers)
 
 </div>
 
@@ -35,14 +36,41 @@ Right now I'm adding the cloud layer to that stack through a **45-day AWS course
 - 🌱 Previously AI/ML Intern at **Edunet Foundation**
 - 🎯 Open to entry-level **AI, data, and software roles**, and internships that convert to full-time
 
+```yaml
+name: JN Gokul Krishna
+located_in: Cheyyar, Tamil Nadu, India
+education: B.Tech in Artificial Intelligence and Data Science (2023-2027)
+college: Rajalakshmi Engineering College, Chennai
+current_focus: Agentic AI, Machine Learning and Full-Stack AI Products
+target_roles:
+  - AI / ML Engineer
+  - Data Scientist / Data Analyst
+  - Python Developer
+  - Software Developer
+philosophy: "Models are easy. Products people can use - that is the engineering."
+daily_routine:
+  - Build AI products with Python, FastAPI and React
+  - Experiment with LLMs, RAG and agentic workflows
+  - Analyse data and turn it into decisions
+  - Document what I learn in public
+```
+
+### 🎯 What I Bring to the Table
+
+- 🤖 **Agentic AI builder** — Text-to-SQL, MCP tool routing, self-correcting agents over 100,000 transactions
+- 🛠️ **Full-stack AI** — FastAPI backends, React frontends, dashboards people actually open
+- 📊 **Data-first thinking** — forecasting, analytics and intelligent matching, not just model scores
+- 🌱 **Internship proven** — AI/ML Intern at Edunet Foundation, crop and fertilizer recommendation system
+- 🔄 **Continuous learner** — building in public, one commit at a time
+
 ---
 
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| **🤖 Agentic AI Decision Support Platform** | Ask business questions in plain English over **100,000 retail transactions** — the agent writes SQL, self-corrects on errors with retries, forecasts revenue, and explains the answer | React.js · FastAPI · Llama 3.2 · Ollama · MCP · Prophet |
-| **🍲 AI-Based Surplus Food Redistribution System** | Matches surplus food to the right recipients intelligently, with role-based workflows and dashboards for donors, NGOs, and admins | React.js · FastAPI · Machine Learning · REST APIs |
+| [**🤖 Agentic AI Decision Support Platform**](https://github.com/gokul202005/agentic-ai-) | Ask business questions in plain English over **100,000 retail transactions** — the agent writes SQL, self-corrects on errors with retries, forecasts revenue, and explains the answer | React.js · FastAPI · Llama 3.2 · Ollama · MCP · Prophet |
+| [**🍲 AI-Based Surplus Food Redistribution System**](https://github.com/gokul202005/design-thinking-1) | Matches surplus food to the right recipients intelligently, with role-based workflows and dashboards for donors, NGOs, and admins | React.js · FastAPI · Machine Learning · REST APIs |
 | **🌾 Crop & Fertilizer Recommendation System** | Recommends crops and fertilizer from soil and weather inputs — built during my Edunet Foundation internship | Python · Machine Learning · Scikit-learn |
 
 ---
@@ -130,6 +158,35 @@ Right now I'm adding the cloud layer to that stack through a **45-day AWS course
 
 **AI/ML Intern — Edunet Foundation** *(Jan–Feb 2025)*
 AICTE–Shell virtual internship. Built a crop and fertilizer recommendation system applying machine learning to real agricultural inputs.
+
+---
+
+---
+
+## 🏆 Certifications & Achievements
+
+- **PALS Analyze Case Study 2025** — Smart Urban Flood Management with AI and data-driven approaches
+- **Develop with Python for AI and Machine Learning** — completed learning path
+- **UI/UX Design with Figma: 5+ Real World Projects** — Udemy
+- [![Credly Badges](https://img.shields.io/badge/🏅_View_All_Badges_on_Credly-FF6B35?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/jn-gokul-krishna)
+
+---
+
+## 💼 Open to Roles
+
+![AI ML Engineer](https://img.shields.io/badge/AI_/_ML_Engineer-38BDF8?style=flat-square&labelColor=0D1117)
+![Data Scientist](https://img.shields.io/badge/Data_Scientist-818CF8?style=flat-square&labelColor=0D1117)
+![Python Developer](https://img.shields.io/badge/Python_Developer-3776AB?style=flat-square&labelColor=0D1117)
+![Software Developer](https://img.shields.io/badge/Software_Developer-FF9900?style=flat-square&labelColor=0D1117)
+![Data Analyst](https://img.shields.io/badge/Data_Analyst-00C853?style=flat-square&labelColor=0D1117)
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
+
+**⭐ If you find my work helpful, consider giving a star to my repositories!**
+
+</div>
 
 ---
 

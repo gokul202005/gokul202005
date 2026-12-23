@@ -205,6 +205,20 @@ AICTE–Shell virtual internship. Built a crop and fertilizer recommendation sys
 
 </div>
 
+---
+
+## 🐍 Watch My Contributions Get Eaten
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gokul202005/gokul202005/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gokul202005/gokul202005/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/gokul202005/gokul202005/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,50:818CF8,100:38BDF8&height=110&section=footer" alt="Colourful footer banner" />

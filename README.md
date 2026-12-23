@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:818CF8,100:FF9900&height=180&section=header&text=JN%20Gokul%20Krishna&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer&descAlignY=58&descSize=18" alt="Colourful header banner" />
+
+</div>
+
+<div align="center">
+
 # Hi, I'm JN Gokul Krishna 👋
 
 ### Final-Year AI & Data Science Engineer · Building Agentic AI Products · Learning AWS Cloud
@@ -43,6 +49,13 @@ Right now I'm adding the cloud layer to that stack through a **45-day AWS course
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,aws,linux,git,github,mysql,mongodb,tensorflow&theme=dark" alt="Colourful tech icons" />
+
+</div>
+
+
 **Languages & Backend**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -82,12 +95,12 @@ Right now I'm adding the cloud layer to that stack through a **45-day AWS course
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gokul202005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul202005&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gokul202005&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul202005&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=gokul202005&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=gokul202005&theme=radical&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gokul202005&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gokul202005&theme=react-dark&hide_border=true&area=true" alt="Contribution activity graph" />
 
 </div>
 
@@ -112,5 +125,11 @@ AICTE–Shell virtual internship. Built a crop and fertilizer recommendation sys
 ### *"Models are easy. Products people can use — that's the engineering."*
 
 ⭐ From [gokul202005](https://github.com/gokul202005) — building in public, one commit at a time.
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,50:818CF8,100:38BDF8&height=110&section=footer" alt="Colourful footer banner" />
 
 </div>
